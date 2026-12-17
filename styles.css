@@ -51,22 +51,19 @@ h1, h2, h3 { font-family: var(--serif); }
 .tool-row { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin-top: 35px; }
 .explore-section { padding-block: 84px 94px; background: var(--paper-deep); }
 .section-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 28px; }
-.section-heading .eyebrow { margin-bottom: 10px; }
 .section-heading h2 { margin: 0; }
-.section-note { padding-bottom: 7px; color: var(--muted); font-size: 12px; }
 .link-cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 13px; }
-.link-card { position: relative; min-height: 190px; display: flex; flex-direction: column; padding: 23px 22px; background: var(--white); border: 1px solid rgba(36,66,56,.06); text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
+.link-card { position: relative; min-height: 190px; display: flex; align-items: center; flex-direction: column; padding: 23px 22px; background: var(--white); border: 1px solid rgba(36,66,56,.06); text-align: center; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
 .link-card:hover { transform: translateY(-3px); box-shadow: 0 12px 25px rgba(36,66,56,.07); }
-.card-index { color: #809480; font-size: 9px; font-weight: 700; letter-spacing: .14em; }
-.card-title { margin-top: 26px; color: var(--forest); font: 600 21px/1.2 var(--serif); letter-spacing: -.02em; }
-.card-description { max-width: 245px; margin-top: 8px; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.card-title { margin-top: auto; color: var(--forest); font: 600 21px/1.2 var(--serif); letter-spacing: -.02em; }
+.card-description { max-width: 245px; margin: 8px 0 auto; color: var(--muted); font-size: 11px; line-height: 1.6; }
 .card-arrow { position: absolute; top: 21px; right: 21px; color: var(--forest); font-size: 18px; }
 .next-section { padding-block: 83px 92px; }
-.coming-soon-button { flex: 0 0 auto; border: 0; opacity: 1; cursor: not-allowed; white-space: nowrap; }
 .leadership-line { padding-top: 0; border-top: 0; }
 .resume-line { display: flex; justify-content: space-between; align-items: center; padding: 28px 0 0; border-top: 1px solid var(--line); }
 .resume-line .eyebrow { margin-bottom: 4px; }
 .resume-line h3 { margin: 0; font-size: 18px; font-weight: 600; }
+.button { min-width: 180px; min-height: 41px; justify-content: center; }
 .button { display: inline-flex; gap: 22px; align-items: center; padding: 12px 16px; text-decoration: none; font-size: 11px; font-weight: 600; }
 .button-dark { background: var(--forest); color: var(--white); }
 .button-dark:hover { background: #315b4b; }
@@ -88,6 +85,7 @@ h1, h2, h3 { font-family: var(--serif); }
 .projects-list { padding-block: 18px 88px; }
 .project-card { padding-block: 31px 53px; }
 .project-meta { display: flex; justify-content: space-between; gap: 20px; color: #819381; font-size: 9px; font-weight: 700; letter-spacing: .13em; }
+.project-meta span:last-child { margin-left: auto; }
 .project-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 75px; padding-top: 32px; }
 .project-grid h2 { max-width: 360px; margin: 0 0 15px; font-size: 37px; line-height: 1.12; font-weight: 600; letter-spacing: -.02em; }
 .project-deck { max-width: 340px; color: var(--muted); font-size: 14px; line-height: 1.75; }
@@ -116,7 +114,8 @@ h1, h2, h3 { font-family: var(--serif); }
 .education-card .credential-detail { max-width: 620px; margin-top: 9px; line-height: 1.7; }
 .credential-date { color: var(--muted); font-size: 10px; white-space: nowrap; }
 .credential-list { margin-left: 235px; border-top: 1px solid var(--line); }
-.credential-row { display: grid; grid-template-columns: 1fr; align-items: start; padding: 21px 0; border-bottom: 1px solid var(--line); }
+.credential-row { display: block; width: 100%; padding: 21px 0; border-bottom: 1px solid var(--line); }
+.credential-row > div { width: 100%; min-width: 0; }
 .credential-row h3 { margin: 0 0 5px; color: var(--forest); font-size: 15px; font-weight: 600; letter-spacing: -.02em; }
 .credential-row p { max-width: 690px; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
 .recognition-section { padding-bottom: 85px; }
@@ -141,7 +140,6 @@ h1, h2, h3 { font-family: var(--serif); }
   .section-heading { align-items: start; flex-direction: column; gap: 9px; }
   .link-cards { grid-template-columns: 1fr; }
   .link-card { min-height: 155px; }
-  .card-title { margin-top: 20px; }
   .page-hero { padding-block: 62px 52px; }
   .page-hero h1 { font-size: clamp(56px, 14vw, 82px); }
   .project-grid { grid-template-columns: 1fr; gap: 5px; }
